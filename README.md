@@ -1,60 +1,90 @@
 # 🎵 Sri Lankan Live Radio Player
 
-A modern web-based radio player for Sri Lankan radio stations that's faster than a tuk-tuk in Colombo traffic! 🛺💨
+A modern, minimalist web-based radio player for Sri Lankan radio stations that's faster than a tuk-tuk in Colombo traffic! 🛺💨
 
 ## Features
 
 - 🎵 27+ Sri Lankan radio stations (more than the number of hoppers you can eat! 😋)
-- 🎨 Modern, responsive design (smoother than pol sambol)
-- 💾 Remembers last played station (like your favorite kottu spot)
-- 🔊 Volume memory across sessions
-- 📱 Mobile-friendly interface (works great even on your nangi's phone)
+- 🎨 Modern, minimalist monospace design
+- 💾 Auto-saves your last played station
+- 🔊 Remembers your volume settings
+- 📱 Fully responsive mobile interface
 - 🖼️ Station logos for visual identification
-- ⏭️ Easy navigation with play/next controls
-- 🌈 Sri Lankan flag-inspired color scheme (proud like a lion! 🦁)
-- 🔍 Clean station list with hover effects
-- 🎯 Error handling for stream issues (more reliable than Colombo electricity 😅)
+- ⏭️ Complete playback controls (previous, play/pause, next)
+- 🎯 Smart error handling with backup streams
+- 🔇 Mute/unmute functionality
+- 📋 Clean, single-column station list
+- ⚡ Smooth animations and transitions
+- 🌙 Dark theme for comfortable viewing
 
-## What's Playing?
+## Technical Features
 
-Listen to everything from:
-- Latest Sinhala hits 🎤
-- Tamil chart-toppers 🎼
-- Baila beats that'll make you dance 💃
-- News updates faster than the neighborhood aunty 📰
-- Morning shows that wake you up better than your mother 😄
+### User Interface
+- Monospace typography using JetBrains Mono
+- Minimalist black and white color scheme
+- Responsive grid layout for all screen sizes
+- Touch-optimized controls for mobile devices
+- Smooth hover and selection effects
+- Consistent spacing and padding across views
 
-## Technical Details
+### Player Features
+- Real-time stream status updates
+- Volume slider with visual feedback
+- Station information display
+- Current playing status indicator
+- Persistent volume settings
+- Last played station memory
+- Error recovery system
 
 ### Dependencies
-- jQuery 3.3.1 (smoother than fresh curd and treacle)
+- jQuery 3.3.1
 - HTML5 Media 1.1.8
 - Plyr 3.3.21
+- JetBrains Mono font
 
 ### Browser Support
-Works on:
-- Chrome (like a well-oiled tuk-tuk)
-- Firefox (steady like a Kandy dancer)
-- Safari (smooth like egg hoppers)
-- Edge (reliable like Ceylon Tea ☕)
-- Opera (classic like Panadol)
+Works on all modern browsers:
+- Chrome
+- Firefox
+- Safari
+- Edge
+- Opera
 
 ## Installation
 
-As easy as making instant noodles:
 1. Clone the repository
-2. Ensure all dependencies are loaded
-3. Open index.html in a modern browser
-4. Enjoy some Sri Lankan musical magic! ✨
+2. No build process required - it's a single HTML file!
+3. Open index.html in your browser
+4. Start enjoying Sri Lankan radio! ✨
 
 ## Development
 
 Built with:
-- HTML5 for structure (strong like Sigiriya rock)
-- CSS3 for styling (colorful like Vesak lanterns)
-- JavaScript for functionality
-- Plyr for media controls
-- Local storage for user preferences (better memory than an elephant 🐘)
+- HTML5 for structure
+- CSS3 with modern features:
+  - CSS Grid
+  - Flexbox
+  - CSS Variables
+  - Media Queries
+- Vanilla JavaScript
+- LocalStorage for persistence
+- SVG icons for controls
+
+## File Structure
+
+```
+.
+├── index.html          # Single file containing all HTML, CSS, and JavaScript
+├── favicon.ico         # Site favicon
+├── LICENSE            # License file
+├── README.md          # Project documentation
+└── images/
+    └── stations/     # Radio station logos (27+ station images)
+        ├── sirasa_fm.png
+        ├── ran_fm.png
+        ├── y_fm.png
+        └── ...       # Other station logos
+```
 
 ## Contributing
 
@@ -63,12 +93,10 @@ Feel free to submit issues and enhancement requests! We're friendly like Sri Lan
 ## License
 
 This project is licensed under the WTFPL License - see the LICENSE file for details.
-(Free like the breeze at Galle Face Green 🌊)
 
 ## Credits
 
 Made with ❤️ in Ceylon by [shiey](http://isuru.eu.org/)
-(Powered by Rice & Curry and lots of Ceylon Tea ☕)
 
 ---
 *"Api thamai hondatama kare!"* 🇱🇰
